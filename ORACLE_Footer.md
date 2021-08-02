@@ -1,0 +1,1 @@
+This is the Oracle footer
